@@ -1,0 +1,4 @@
+# This directory contains the GGUF model file
+# Download using: powershell scripts/download-model.ps1
+# The model file is NOT committed to git (~400MB)
+*.gguf

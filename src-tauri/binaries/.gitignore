@@ -1,0 +1,5 @@
+# This directory contains the llama-server binary
+# Download using: powershell scripts/download-model.ps1
+# Binaries are NOT committed to git
+*.exe
+llama-server-*
